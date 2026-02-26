@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora IMC</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="card">
+    <h2>Calculadora de Índice de Masa Corporal</h2>
+
+
+    <form id="imcForm">
+
+
+        <input type="text" id="nombre" placeholder="Nombre">
+        <input type="number" id="edad" placeholder="Edad">
+        <input type="number" id="peso" placeholder="Peso en kg">
+        <input type="number" step="0.01" id="estatura" placeholder="Estatura en metros (Ej: 1.75)">
+        <input type="email" id="correo" placeholder="Correo electrónico">
+
+
+        <button type="button" onclick="calcularIMC()">Calcular IMC</button>
+        <button type="button" onclick="enviarResultados()">Enviar resultados</button>
+
+
+    </form>
+
+    <div id="error" class="error"></div>
+
+
+    <div id="resultado" class="resultado">
+
+        <h3 id="valorIMC"></h3>
+        <h3 id="categoria"></h3>
+        <p id="mensaje"></p>
+        <ul id="recomendaciones"></ul>
+        <img id="imagenIMC" src="" alt="">
+
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
